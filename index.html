@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نتيجة الشهادة الإعدادية</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      direction: rtl;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #003366;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #1e90ff;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #0d6efd;
+    }
+    .result {
+      margin-top: 20px;
+      background: #fafafa;
+      padding: 15px;
+      border-radius: 5px;
+      display: none;
+    }
+    .result p {
+      margin: 6px 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>نتيجة الشهادة الإعدادية</h2>
+
+  <input type="number" id="seatNumber" placeholder="اكتب رقم الجلوس">
+  <button onclick="showResult()">عرض النتيجة</button>
+
+  <div class="result" id="resultBox">
+    <p><strong>الاسم:</strong> محمد أيمن حسين إبراهيم عزب</p>
+    <p><strong>رقم الجلوس:</strong> 126910</p>
+    <hr>
+    <p>اللغة العربية: 27.5</p>
+    <p>اللغة الإنجليزية: 22</p>
+    <p>الرياضيات: 25</p>
+    <p>العلوم: 24</p>
+    <p>الدراسات الاجتماعية: 25</p>
+    <hr>
+    <p><strong>المجموع الكلي:</strong> 123.5</p>
+  </div>
+</div>
+
+<script>
+  function showResult() {
+    const seat = document.getElementById("seatNumber").value;
+    const resultBox = document.getElementById("resultBox");
+
+    if (seat === "126910") {
+      resultBox.style.display = "block";
+    } else {
+      resultBox.style.display = "none";
+      alert("رقم الجلوس غير صحيح");
+    }
+  }
+</script>
+
+</body>
+</html>
